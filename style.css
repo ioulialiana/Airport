@@ -1,0 +1,337 @@
+h1{
+    text-align: center;
+}
+
+nav ul{
+    list-style-type: none;
+    background-color: rgb(186, 224, 255);
+    opacity: 0.8;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+}
+.navbar {
+    border: 1px solid rgb(145, 186, 248);
+}
+nav a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    align-items: center;
+    height: 28%;
+    scale: 1.1;
+}
+nav a:hover{
+    background-color: rgb(255, 255, 255);
+}
+nav li{
+    float: left;
+    height: 8%;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgb(186, 224, 255);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgb(69, 123, 173);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+
+.sidebar li{
+    width: 100%;
+}
+.sidebar a{
+    width: 100%;
+}
+
+.menu-button{
+    display: none;
+}
+
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: #cccccc; /* Fallback color */
+    background-image: url("planeimage.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover; /* This is the key property */
+    background-attachment: fixed; /* Optional: keeps background fixed while scrolling */
+}
+
+
+form input{
+    border: 1px solid rgb(149, 207, 255);
+}
+
+form input:focus{
+    outline: 1px solid rgb(255, 234, 234);
+}
+
+button:hover {
+    background-color: rgb(149, 207, 255);
+    cursor: pointer;
+}
+
+.final {
+    background-color:rgb(127, 177, 218);
+    padding: 20px;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius:25px;
+    outline-color: rgb(206, 233, 255);
+}
+
+.conf {
+    background-color:rgb(127, 177, 218);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline-color: rgb(149, 207, 255);
+}
+.conf:hover {
+    background-color: rgb(215, 239, 255);
+}
+
+input {
+    padding: 5px;
+    border-radius: 10px;
+}
+
+select {
+    background-color:#fffefe;
+    padding: 10px;
+    border-radius: 10px;
+    outline-color: rgb(255, 238, 241);
+    right: 30px;
+}
+
+select:hover {
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+     body {
+        background-attachment: scroll;
+    }
+}
+
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+.regButton {
+    background-color:rgb(146, 206, 255);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline-color: rgb(149, 207, 255);
+}
+
+.regButton:hover {
+    background-color:#cfeaff;
+}
+
+.logReg {
+    font-size: 17px;
+}
+
+.eye {
+    vertical-align: sub;
+}
+
+.eye:hover {
+    background-color: rgb(194, 238, 255);
+    border-radius: 8px;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(192, 227, 255);
+    opacity: 0.9;
+    border-radius: 20px;
+    width: 80%;
+    min-width: 340px; /* minimum width */
+    padding: 20px;
+    border: 1px solid rgb(158, 197, 255);
+    margin: 0 auto; /* center the main element */
+    margin-bottom: 200px; /* ensure space for footer */
+}
+
+.title {
+    font-size: 25px;
+}
+
+.body2 {
+    background-color:rgb(97, 205, 255);
+}
+
+
+footer {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(234, 244, 252);
+    padding: 5px;
+    border: 1px solid rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    margin-top: auto;
+}
+
+.map {
+    margin-bottom: 10px;
+}
+
+ .info {
+    font-size: 20px;
+    text-align: center;
+    color: black;
+ }
+ 
+
+ .button {
+    background-color:rgb(146, 206, 255);
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline-color: rgb(149, 207, 255);
+ }
+
+.price-summary {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.passenger-details table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    text-align: center;
+    color: black;
+}
+
+.welcome-message {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    color: #333;
+    text-align: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+            
+.welcome-message p {
+    margin: 0;
+    font-weight: bold;
+}
+.cancellation-section {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+            
+.cancellation-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+            
+.flight-select {
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+    min-width: 300px;
+}
+            
+.cancel-button {
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+            
+.cancel-button:hover {
+    background-color: #c82333;
+}
+            
+.cancel-button:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+            
+.confirmation-message {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+            
+.confirmation-message.warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.tick {
+    text-align: center;
+    color: rgb(108, 140, 226);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.tick2 {
+    text-align: center;
+    color: rgb(163, 15, 15);
+    font-size: 20px;
+}
+
+
